@@ -149,6 +149,18 @@
           "type": "string",
           "description": "Media type of the substrate, e.g. application/vnd.faf+yaml."
         },
+        "iana": {
+          "type": "string",
+          "description": "URL of the IANA record for the substrate's media type."
+        },
+        "deterministic": {
+          "type": "boolean",
+          "description": "True when the referenced .faf scores deterministically. Carries no score."
+        },
+        "generated": {
+          "type": "string",
+          "description": "Date-time copied from the referenced .faf."
+        },
         "version": { "type": "string" }
       }
     },
