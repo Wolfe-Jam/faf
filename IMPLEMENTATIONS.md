@@ -11,7 +11,7 @@ FAFb **wire v2** is specified in [faf-rust `BINARY-FORMAT.md`](https://github.co
 
 | Package | Version | Registry | Install |
 |---------|---------|----------|---------|
-| [faf-cli](https://npmjs.com/package/faf-cli) | v8.10.1 | npm · Homebrew | `npm i -g faf-cli` · `brew install wolfe-jam/faf/faf-cli` |
+| [faf-cli](https://npmjs.com/package/faf-cli) | v8.18.0 | npm · Homebrew | `npm i -g faf-cli` · `brew install wolfe-jam/faf/faf-cli` |
 
 `npx faf-cli auto` writes or refreshes `project.faf`. `faf compile` emits a `.fafb` via the WASM kernel. Live totals: [faf.one/downloads](https://faf.one/downloads).
 
@@ -30,7 +30,7 @@ FAFb **wire v2** is specified in [faf-rust `BINARY-FORMAT.md`](https://github.co
 
 | Package | Version | Formats | Registry | Install |
 |---------|---------|---------|----------|---------|
-| [faf-cli](https://npmjs.com/package/faf-cli) | v8.10.1 | `.fafm` (`faf memory`), `.fafa` (`faf cards` reads `agent.fafa`) | npm | `npm i -g faf-cli` |
+| [faf-cli](https://npmjs.com/package/faf-cli) | v8.18.0 | `.fafm` (`faf memory`), `.fafa` (`faf cards` reads `agent.fafa`) | npm | `npm i -g faf-cli` |
 | [claude-fafm-sdk](https://pypi.org/project/claude-fafm-sdk/) | 2.2.0 | `.fafm` (`knowledge` profile) | PyPI | `pip install claude-fafm-sdk` |
 | [grok-faf-voice](https://pypi.org/project/grok-faf-voice/) | 0.6.0 | `.fafm` (`voice` profile; reads `knowledge` too) | PyPI | `pip install grok-faf-voice` |
 | [faf-agent-mcp](https://pypi.org/project/faf-agent-mcp/) | 0.1.4 | `.fafa` (publishes its own `agent.fafa`) | PyPI | `pip install faf-agent-mcp` |

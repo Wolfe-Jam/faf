@@ -5,7 +5,7 @@
 **MIME Type:** `application/vnd.fafm+yaml`
 **File Extension:** `.fafm`
 **IANA Registration:** Registered 2026-05-13
-**Last Updated:** 2026-11-17
+**Last Updated:** 2026-12-24
 
 ---
 
@@ -79,7 +79,8 @@ memory:
 ```
 
 **Required Fields:** `version`, `namepoint`, `created`, `last_etched`, `memory`
-**Optional Fields:** `profile`, `retention`, `index`, `preferences`, `custom`
+**Optional Fields:** `profile`, `retention`, `index`
+**Optional, inside `memory`:** `facts`, `sessions`, `preferences`, `custom`, `tombstones` (§8.1)
 
 ---
 
