@@ -1,12 +1,12 @@
 # `.fafa` — FAF Agent Format Specification
 
-**Version:** 1.0.1
+**Version:** 1.0.2
 **Status:** Stable
 **MIME Type:** `application/vnd.fafa+yaml`
 **File Extension:** `.fafa`
 **IANA Registration:** Registered 2026-06-26 (vendor tree)
 **DOI:** [10.5281/zenodo.21951641](https://doi.org/10.5281/zenodo.21951641)
-**Last Updated:** 2026-11-17
+**Last Updated:** 2026-12-24
 
 ---
 
@@ -129,7 +129,7 @@ Describes the infrastructure context within which the agent operates. It does no
 
 Cites the context substrate the agent operates from. This is the FAF-family integration point: a `.fafa` agent SHOULD declare which `.faf` it reads.
 
-**Optional:** `faf` (reference to a `.faf` document — path, URL, or namepoint), `fafm` (reference to a `.fafm` document), `mediaType` (media type of the substrate), `version`.
+**Optional:** `faf` (reference to a `.faf` document — path, URL, or namepoint), `fafm` (reference to a `.fafm` document), `mediaType` (media type of the substrate), `iana` (URL of the IANA record for that media type), `deterministic` (boolean — true when the referenced `.faf` scores deterministically; it carries no score), `generated` (date-time copied from the referenced `.faf`), `version`.
 
 ---
 
@@ -253,6 +253,7 @@ The top-level `version` field declares which version of this specification the d
 | 0.1 | 2026-05-11 | Initial draft |
 | 1.0 | 2026-05-18 | Stable release for IANA registration |
 | 1.0.1 | 2026-11-17 | Corrections to match the schema, which is unchanged: the provenance media-type field is `mediaType` (the text said `spec`); `agent.displayName` listed; §16 aligned with the IANA registration (no optional parameters, versioning in-band); `.fafa` shares no fields with `.faf`. Editorial: neutral examples, plain text |
+| 1.0.2 | 2026-12-24 | `provenance.iana`, `provenance.deterministic` and `provenance.generated` listed. The schema served at faf.one has had them since 2026-08-18, and published cards use them. All optional; no document changes validity |
 
 ---
 
